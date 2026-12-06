@@ -23,6 +23,6 @@ Kéo `clean-your-ads.crx` vào `chrome://extensions` (Developer mode). Chrome h�
 ## Releases
 
 - Latest code: tag `v*` — `clean-your-ads.zip`, `clean-your-ads.crx`, `pack.json`
-- Latest rules: tag `rules-latest` — `pack.json` (extension ưu tiên tag này)
+- Latest rules: [`pack.json` on `main`](https://raw.githubusercontent.com/chnirt/cya-dist/main/pack.json) (extension tự kéo)
 
-Hiện tại: extension **0.2.46** · pack **2026.3.5.59**
+Hiện tại: extension **0.2.47** · pack **2026.3.5.59**

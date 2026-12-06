@@ -1,0 +1,1314 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "2026.3.5.59",
+  "updatedAt": "2026-12-06T06:20:00.000Z",
+  "global": {
+    "id": "global-baseline",
+    "title": "Global shared baseline",
+    "description": "Kế thừa mọi trang: network CDN/lander + cosmetic slot đã chứng minh + aam empty. Site chỉ còn path first-party / early / stack lạ.",
+    "enabledByDefault": true,
+    "techniques": [
+      {
+        "id": "global-easy-ads",
+        "type": "network",
+        "title": "Chặn domain ads phổ biến (toàn cục)",
+        "description": "Chặn doubleclick, googlesyndication, taboola…",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://*.doubleclick.net/*",
+            "*://*.googlesyndication.com/*",
+            "*://*.googleadservices.com/*",
+            "*://*.googletagservices.com/*",
+            "*://*.scorecardresearch.com/*",
+            "*://*.adnxs.com/*",
+            "*://*.adsrvr.org/*",
+            "*://*.taboola.com/*",
+            "*://*.outbrain.com/*",
+            "*://*.popads.net/*",
+            "*://*.propellerads.com/*",
+            "*://*.adsterra.com/*"
+          ]
+        }
+      },
+      {
+        "id": "global-casino-landers",
+        "type": "network",
+        "title": "Chặn lander casino / shortlink (toàn cục)",
+        "description": "th3plus, 6789x, MAY88/FO88/Zowin/VIC88, linkroyal + bitly VN — dùng chung nhiều mirror.",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://th3plus.pages.dev/*",
+            "*://6789x.site/*",
+            "*://*.6789x.site/*",
+            "*://may88.attorney/*",
+            "*://*.may88.attorney/*",
+            "*://fo88.beauty/*",
+            "*://*.fo88.beauty/*",
+            "*://zowin.vodka/*",
+            "*://*.zowin.vodka/*",
+            "*://vic88.chat/*",
+            "*://*.vic88.chat/*",
+            "*://shortlink.linkroyal.workers.dev/*",
+            "*://bit.ly/*",
+            "*://bityvnn.com/*",
+            "*://*.bityvnn.com/*",
+            "*://tinyvnn.com/*",
+            "*://*.tinyvnn.com/*",
+            "*://bitlyvnm.com/*",
+            "*://*.bitlyvnm.com/*",
+            "*://bittyvn.com/*",
+            "*://*.bittyvn.com/*",
+            "*://uplcm.com/*",
+            "*://*.uplcm.com/*",
+            "*://hai8g.com/*",
+            "*://*.hai8g.com/*",
+            "*://*.adqc.net/*",
+            "*://adqc.net/*",
+            "*://gem88.ws/*",
+            "*://*.gem88.ws/*",
+            "*://manbet.net/*",
+            "*://*.manbet.net/*",
+            "*://*.chinhhang.club/*",
+            "*://max79chinhhang.club/*",
+            "*://nhatvipchinhhang.club/*",
+            "*://zo88chinhhang.club/*",
+            "*://lp.sun.win/*",
+            "*://*.sun.win/*",
+            "*://sun.win/*"
+          ]
+        }
+      },
+      {
+        "id": "global-casino-assets",
+        "type": "network",
+        "title": "Chặn ảnh casino self-host theo tên file (toàn cục)",
+        "description": "xx8/ad88/vsbet/u888/hi88/qq88.webp (+ xx8-popup) — tên file QC cố định trên nhiều mirror; không chặn mọi .webp.",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://*/xx8.webp",
+            "*://*/xx8-popup.webp",
+            "*://*/xx8-popup.webp*",
+            "xx8-popup.webp",
+            "*://*/ad88.webp",
+            "*://*/vsbet.webp",
+            "*://*/u888.webp",
+            "*://*/hi88top.webp",
+            "*://*/hi88bot.webp",
+            "*://*/hi88cat.webp",
+            "*://*/qq88.webp"
+          ]
+        }
+      },
+      {
+        "id": "global-pop-cdn",
+        "type": "network",
+        "title": "Chặn pop / inject CDN (toàn cục)",
+        "description": "WP ads-manager/popup-protect, adcenter.cx, GitHub ads repos (giaitritonghop…), khustile, AdCash, Revive, cloudfront ads CDN.",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://*/wp-content/plugins/ads-manager/*",
+            "*://*/wp-content/plugins/popup-protect/*",
+            "*://adcenter.cx/*",
+            "*://*.adcenter.cx/*",
+            "*://raw.githubusercontent.com/giaitritonghop1711-collab/*",
+            "*://*.khustile.com/*",
+            "*://khustile.com/*",
+            "*://acscdn.com/*",
+            "*://*.acscdn.com/*",
+            "*://rapidadexchange.com/*",
+            "*://*.rapidadexchange.com/*",
+            "*://clear-vine.com/*",
+            "*://*.clear-vine.com/*",
+            "*://itvmovies.me/*",
+            "*://*.itvmovies.me/*",
+            "*://embellishedcoffee.com/*",
+            "*://*.embellishedcoffee.com/*",
+            "*://nautical-hand.com/*",
+            "*://*.nautical-hand.com/*",
+            "*://gruesomefuture.com/*",
+            "*://*.gruesomefuture.com/*",
+            "*://dismal-library.pro/*",
+            "*://*.dismal-library.pro/*",
+            "*://*.rophim9.vip/*",
+            "*://rophim9.vip/*",
+            "*://*/c-asyncjs.php*",
+            "*://*/c-lg.php*",
+            "*://*/c-cl.php*",
+            "*://d351izjhjvccs2.cloudfront.net/*",
+            "*://driverhugoverblown.com/*",
+            "*://*.driverhugoverblown.com/*",
+            "*://yl.immoveddewani.com/*",
+            "*://*.immoveddewani.com/*",
+            "*://immoveddewani.com/*",
+            "*://waust.at/*",
+            "*://*.waust.at/*",
+            "*://jw.spundupery.rest/*",
+            "*://*.spundupery.rest/*",
+            "*://displayendpointstarring.com/*",
+            "*://*.displayendpointstarring.com/*",
+            "*://coosync.com/*",
+            "*://*.coosync.com/*",
+            "*://fhvfd.com/*",
+            "*://*.fhvfd.com/*",
+            "*://pub-5fed774e465e4b98976b32ac90065247.r2.dev/*"
+          ]
+        }
+      },
+      {
+        "id": "global-player-ad-cdn",
+        "type": "network",
+        "title": "Chặn CDN video QC trong player (toàn cục)",
+        "description": "streamxx normal-ads + video.subflix.co TVC. Không chặn streamc / stream-hls.subflix (phim).",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://streamxx.net/*",
+            "*://*.streamxx.net/*",
+            "*://video.subflix.co/*",
+            "*://*.video.subflix.co/*"
+          ]
+        }
+      },
+      {
+        "id": "global-idgraph",
+        "type": "network",
+        "title": "Chặn fingerprint + cookie-sync ngầm (toàn cục)",
+        "description": "Connatix identity / Lotame crwdcntrl / dtscout / ingage — không phải banner.",
+        "enabledByDefault": true,
+        "config": {
+          "block": [
+            "*://*.connatix.com/*",
+            "*://connatix.com/*",
+            "*://*.crwdcntrl.net/*",
+            "*://crwdcntrl.net/*",
+            "*://*.dtscout.com/*",
+            "*://dtscout.com/*",
+            "*://*.ingage.tech/*",
+            "*://ingage.tech/*",
+            "*://*.tynt.com/*",
+            "*://tynt.com/*",
+            "*://*.mrktmtrcs.net/*",
+            "*://mrktmtrcs.net/*"
+          ]
+        }
+      },
+      {
+        "id": "global-aam-empty",
+        "type": "scriptlet",
+        "title": "Tắt aam_ads_data (toàn cục)",
+        "description": "WP ads-manager: empty aam_ads_data trên mọi trang — mirror AAM mới hưởng ngay.",
+        "enabledByDefault": true,
+        "config": {
+          "scriptlet": "set-constant",
+          "args": ["aam_ads_data", "emptyArr"]
+        }
+      },
+      {
+        "id": "global-cosmetic-slots",
+        "type": "css-hide",
+        "title": "Ẩn khung QC đã biết (toàn cục)",
+        "description": "Slot chứng minh qua nhiều mirror — kế thừa không cần site profile. Selector cụ thể, không [class*=ad].",
+        "enabledByDefault": true,
+        "config": {
+          "selectors": [
+            ".ads-banner",
+            "#top-fish",
+            "#top-banner",
+            "#body-banner",
+            "#cat-fish",
+            "#catfish_ad",
+            "#catfish_ad_top",
+            ".popup-ads-banner",
+            ".popup-ads-banner *",
+            ".mp-adz",
+            ".mp-adb",
+            "#mp-adx-wc",
+            ".ad-container.watch-banner-2",
+            ".watch-banner-2",
+            "#mc-topfish",
+            ".mc-topfish-second",
+            ".topfish-close",
+            ".mcads-two",
+            ".mcads-top",
+            "#mcads-top-extra",
+            "#mcads-catfish",
+            "#mcads-popup-overlay",
+            ".mcads-popup-box",
+            ".mcads-popup-link",
+            ".mcads-popup-image",
+            ".mcads-popup-open",
+            ".sspp-area",
+            ".adserver",
+            ".catfish-bottom",
+            ".banner-bottom-double",
+            ".row-topic-ad",
+            ".row-topic.adserver",
+            ".slider-heading-ad-compact",
+            ".container-aam",
+            ".aam-banner-wrapper",
+            ".aam-banner",
+            ".aam-player-banner",
+            ".cat-footer-wrapper",
+            ".cat-header-wrapper",
+            "#catfish",
+            "#catfish_content",
+            ".ads-catfish-strip",
+            ".ads-popup-banner",
+            ".ads-control-button",
+            ".mct-stack",
+            ".mct",
+            ".rmp-container",
+            ".rmp-ad-container",
+            "#popup-overlay",
+            ".popup-overlay",
+            ".ad-popup",
+            "#dontfoid",
+            "#isframe-click-overlay",
+            "#tvc-ad-overlay",
+            "button.no-ads-under",
+            "img[src*='xx8.webp']",
+            "img[src*='xx8-popup']",
+            "img[alt*='popup banner']",
+            "img[alt*='XX8 popup']",
+            "img[src*='ad88.webp']",
+            "img[src*='vsbet.webp']",
+            "img[src*='u888.webp']",
+            "img[alt*='XX8']",
+            "img[alt*='AD88']",
+            "img[src*='adcenter.cx']",
+            "img[src*='giaitritonghop1711-collab']",
+            "img[src*='d351izjhjvccs2.cloudfront.net']",
+            "img[src*='pub-5fed774e465e4b98976b32ac90065247.r2.dev']",
+            "img[alt='Quảng cáo']",
+            ".site-rail-ad",
+            ".site-rail-promo",
+            ".catfish-banner",
+            ".inline-ad-pair",
+            ".revive-frame",
+            ".popup-banner",
+            "[aria-label*='Quảng cáo']"
+          ]
+        }
+      },
+      {
+        "id": "global-dom-overlays",
+        "type": "dom-remove",
+        "title": "Gỡ overlay QC đã biết (toàn cục)",
+        "description": "Remove overlay bắt click / popup đã thấy trên nhiều site.",
+        "enabledByDefault": true,
+        "config": {
+          "selectors": [
+            "#popup-overlay",
+            ".popup-overlay",
+            ".ad-popup",
+            "#dontfoid",
+            "div[znid]",
+            "#aclib",
+            "#isframe-click-overlay",
+            "#tvc-ad-overlay",
+            "#mcads-popup-overlay",
+            ".mcads-popup-box",
+            ".mct-stack"
+          ],
+          "observe": true
+        }
+      }
+    ]
+  },
+  "sites": [
+    {
+      "id": "motchilldu",
+      "matches": [
+        "*://motchilldu.net/*",
+        "*://*.motchilldu.net/*"
+      ],
+      "title": "MotChill (motchilldu.net)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchilldu-aam-data",
+          "type": "scriptlet",
+          "title": "Tắt nguồn chung aam_ads_data",
+          "description": "Công tắc gốc: làm rỗng aam_ads_data → adsmanager.js không tạo banner/catfish/popup.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": [
+              "aam_ads_data",
+              "emptyArr"
+            ]
+          }
+        },
+        {
+          "id": "motchilldu-network",
+          "type": "network",
+          "title": "Chặn ads-manager + /ads/*",
+          "description": "Backup: không tải adsmanager.js / popup.js / GIF casino.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motchilldu.net/ads/*",
+              "*://*.motchilldu.net/ads/*",
+              "*://fly88a1.site/*",
+              "*://ok999.me/*"
+            ]
+          }
+        },
+        {
+          "id": "motchilldu-css-aam-frames",
+          "type": "css-hide",
+          "title": "Ẩn khung .aam-banner / .cat-footer (backup)",
+          "description": "Nếu script chạy trước: ẩn .container-aam, .aam-banner-wrapper, .cat-footer-wrapper.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".container-aam",
+              ".aam-banner-wrapper",
+              ".aam-banner",
+              ".aam-player-banner",
+              ".container-aam-player",
+              ".cat-footer-wrapper",
+              ".cat-header-wrapper",
+              ".cat-header",
+              ".cat-a",
+              ".cat-close-btn"
+            ]
+          }
+        },
+        {
+          "id": "motchilldu-dom-popup",
+          "type": "dom-remove",
+          "title": "Xóa popup phủ màn",
+          "description": "Xóa #popup-overlay / .ad-popup (type popup trong aam_ads_data).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#popup-overlay",
+              ".popup-overlay",
+              ".ad-popup",
+              "#close-ad-btn"
+            ],
+            "observe": true
+          }
+        },
+        {
+          "id": "motchilldu-popupunder",
+          "type": "scriptlet",
+          "title": "Chặn mở tab QC (popupunder)",
+          "description": "Chặn window.open tới domain QC khi bấm.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": [
+              "open",
+              "noopFunc"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchilll-tax",
+      "matches": [
+        "*://motchilll.tax/*",
+        "*://*.motchilll.tax/*"
+      ],
+      "title": "MotChill (motchilll.tax)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchilll-tax-network-popup",
+          "type": "network",
+          "title": "Chặn tracking-ubt + domain popup affiliate",
+          "description": "Script tracking-ubt mở tab tikpeeaff.com khi click; chặn script + domain đích.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motchilll.tax/wp-content/themes/ophim-theme-motchill-wp-main/assets/js/tracking-ubt-5682527.js",
+              "*://tikpeeaff.com/*",
+              "*://*.tikpeeaff.com/*"
+            ]
+          }
+        },
+        {
+          "id": "motchilll-tax-popupunder",
+          "type": "scriptlet",
+          "title": "Chặn window.open popup QC",
+          "description": "Backup nếu tracking-ubt vẫn chạy: noop window.open.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": [
+              "open",
+              "noopFunc"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchillxd-cc",
+      "matches": [
+        "*://motchillxd.cc/*",
+        "*://*.motchillxd.cc/*"
+      ],
+      "title": "MotChill (motchillxd.cc)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchillxd-cc-network-toast",
+          "type": "network",
+          "title": "Chặn plugin mc-toast + feed",
+          "description": "Toast góc màn (promo domain / xin lỗi click ads) từ mc-toast.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motchillxd.cc/wp-content/plugins/mc-toast/*",
+              "*://motchillxd.cc/wp-json/mc-toast/*"
+            ]
+          }
+        },
+        {
+          "id": "motchillxd-cc-css-toast",
+          "type": "css-hide",
+          "title": "Ẩn stack toast góc phải",
+          "description": "Ẩn .mct-stack / .mct nếu script đã inject.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".mct-stack",
+              ".mct",
+              ".mct-stack--br"
+            ]
+          }
+        },
+        {
+          "id": "motchillxd-cc-dom-toast",
+          "type": "dom-remove",
+          "title": "Xóa toast đã hiện",
+          "description": "Gỡ .mct-stack khỏi DOM.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".mct-stack",
+              ".mct"
+            ],
+            "observe": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchillwe-org",
+      "matches": [
+        "*://motchillwe.org/*",
+        "*://*.motchillwe.org/*"
+      ],
+      "title": "MotChill (motchillwe.org)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchillwe-org-network-plugins",
+          "type": "network",
+          "title": "Chặn Revive rail (q7suat)",
+          "description": "Chặn script/ảnh Revive hai bên trang.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://*.motchill.show/*",
+              "*://q7suat.motchillwe.org/*"
+            ]
+          }
+        },
+        {
+          "id": "motchillwe-org-css-rail",
+          "type": "css-hide",
+          "title": "Chặn rail / banner / catfish / slot Revive",
+          "description": "Ẩn rail + catfish + [data-placement] + logo MAY trên card.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".site-rail-ad",
+              ".site-rail-promo",
+              ".site-main-rails__rail",
+              ".home-rail-mini-banner",
+              "[class*='rail-ad']",
+              ".catfish-banner",
+              ".site-header-promo",
+              "[data-placement]",
+              ".revive-frame",
+              ".movie-card-may-logo"
+            ],
+            "css": "/* layout fix applied in apply.js (xl:grid beats stylesheet !important) */"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchill-win",
+      "matches": [
+        "*://motchill.win/*",
+        "*://*.motchill.win/*"
+      ],
+      "title": "MotChill (motchill.win)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchill-win-network-plugins",
+          "type": "network",
+          "title": "Chặn Revive rail (q7suat)",
+          "description": "Chặn script/ảnh Revive hai bên trang.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://*.motchill.show/*",
+              "*://q7suat.motchill.win/*"
+            ]
+          }
+        },
+        {
+          "id": "motchill-win-css-rail",
+          "type": "css-hide",
+          "title": "Chặn rail / banner / catfish / slot Revive",
+          "description": "Ẩn rail + catfish đáy + mọi [data-placement] (banner/inline nhà cái trên /phim/…).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".site-rail-ad",
+              ".site-rail-promo",
+              ".site-main-rails__rail",
+              ".home-rail-mini-banner",
+              "[class*='rail-ad']",
+              ".catfish-banner",
+              ".site-header-promo",
+              "[data-placement]",
+              ".revive-frame",
+              ".movie-card-may-logo"
+            ],
+            "css": "/* layout fix applied in apply.js */"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchilln-bz",
+      "matches": ["*://motchilln.bz/*", "*://*.motchilln.bz/*"],
+      "title": "MotChill (motchilln.bz)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchilln-bz-network-banners",
+          "type": "network",
+          "title": "Chặn ảnh QC nội bộ (first-party)",
+          "description": "AD88/XX8/VSBet/U888 self-host. Lander th3plus/6789x → global-casino-landers.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motchilln.bz/ad88.webp",
+              "*://motchilln.bz/xx8.webp",
+              "*://motchilln.bz/vsbet.webp",
+              "*://motchilln.bz/u888.webp"
+            ]
+          }
+        },
+        {
+          "id": "motchilln-bz-css-ads-banner",
+          "type": "css-hide",
+          "title": "Ẩn .ads-banner / #top-banner / QC đáy",
+          "description": "Ẩn khung banner top + fixed bottom “Tắt QC”.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".ads-banner",
+              "#top-banner",
+              "a[href*='th3plus.pages.dev']",
+              "a[href*='6789x.site']",
+              "img[alt='AD88']",
+              "img[alt='XX8']",
+              "img[alt='VSBet']",
+              "img[alt='U888']",
+              "img[src*='ad88.webp']",
+              "img[src*='xx8.webp']",
+              "img[src*='vsbet.webp']",
+              "img[src*='u888.webp']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phimchillp-im",
+      "matches": ["*://phimchillp.im/*", "*://*.phimchillp.im/*"],
+      "title": "PhimChill (phimchillp.im)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "phimchillp-im-network",
+          "type": "network",
+          "title": "Chặn bet.gif + lander + underdienthoai",
+          "description": "GIF casino GitHub + 03go8/IP lander + script hijack click mobile.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://03go8.com/*",
+              "*://*.03go8.com/*",
+              "*://154.82.109.139/*",
+              "*://phimchillp.im/js/underdienthoai.js"
+            ]
+          }
+        },
+        {
+          "id": "phimchillp-im-css-catfish",
+          "type": "css-hide",
+          "title": "Ẩn catfish / banner bet.gif",
+          "description": "Ẩn #catfish đáy + ảnh vip3229; không ẩn mọi <a> IP (site bọc cả tiêu đề).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#catfish",
+              "#catfish_content",
+              "#hide_catfish",
+              ".catfish-img",
+              "img[alt='vip3229']",
+              "img[src*='bet.gif']",
+              "img[src*='giaitritonghop1711-collab']",
+              "#top_ads",
+              "#ads-preload",
+              "#footer_fixed_ads"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motphim-study",
+      "matches": [
+        "*://motphim.study/*",
+        "*://*.motphim.study/*",
+        "*://*.streamc.xyz/*"
+      ],
+      "title": "MotPhim (motphim.study)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motphim-study-css-dontfo",
+          "type": "css-hide",
+          "title": "Ẩn lớp click #dontfoid + isframe",
+          "description": "AdCash #dontfoid + overlay bắt click đầu trong /api/v1/player (#isframe-click-overlay).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#dontfoid",
+              "div[znid]",
+              "#aclib",
+              "#isframe-click-overlay"
+            ]
+          }
+        },
+        {
+          "id": "motphim-study-dom-clickcatch",
+          "type": "dom-remove",
+          "title": "Gỡ overlay bắt click",
+          "description": "#isframe-click-overlay (player iframe) + #dontfoid (AdCash) — remove khỏi DOM, không chỉ ẩn CSS.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": ["#isframe-click-overlay", "#dontfoid", "div[znid]", "#aclib"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchillea-mom",
+      "matches": ["*://motchillea.mom/*", "*://*.motchillea.mom/*"],
+      "title": "MotChill (motchillea.mom)",
+      "enabledByDefault": true,
+      "techniques": []
+    },
+    {
+      "id": "phimmotchills-sbs",
+      "matches": [
+        "*://phimmotchills.sbs/*",
+        "*://*.phimmotchills.sbs/*",
+        "*://api.yeuphim.biz/*",
+        "*://*.yeuphim.biz/*"
+      ],
+      "title": "PhimMotChill (phimmotchills.sbs)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "phimmotchills-sbs-network",
+          "type": "network",
+          "title": "Chặn GIF catfish cdnplay (first-party path)",
+          "description": "GIF casino trên cdnplay logo/*.gif; giữ logo.png. adppop/TVC/idgraph → global-pop-cdn / global-player-ad-cdn / global-idgraph.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://img-hls.cdnplay.site/images-cdn-91/logo/*.gif"
+            ]
+          }
+        },
+        {
+          "id": "phimmotchills-sbs-dom-tvc",
+          "type": "dom-remove",
+          "title": "Gỡ overlay TVC yeuphim",
+          "description": "Remove #tvc-ad-overlay khỏi DOM (css-hide vẫn giữ).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": ["#tvc-ad-overlay"]
+          }
+        },
+        {
+          "id": "phimmotchills-sbs-css-catfish",
+          "type": "css-hide",
+          "title": "Ẩn catfish / popup / nút Tắt QC",
+          "description": "Ẩn strip đầu/đáy, popup banner, nút floating QC, banner cạnh player.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".ads-catfish-strip",
+              ".ads-catfish-spacer",
+              ".ads-catfish-item",
+              ".ads-catfish-scroll",
+              ".ads-catfish-grid",
+              ".ads-popup-banner",
+              ".ads-control-button",
+              ".ads-banner-stack",
+              ".ads-player-banner-grid",
+              ".sspp-area",
+              "aside[aria-label*='Quảng cáo']",
+              "img[alt='Quảng cáo']"
+            ]
+          }
+        },
+        {
+          "id": "phimmotchills-sbs-css-tvc",
+          "type": "css-hide",
+          "title": "Ẩn overlay TVC trong player yeuphim",
+          "description": "Ẩn #tvc-ad-overlay / countdown / skip khi mp4 đã chặn.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#tvc-ad-overlay",
+              ".tvc-badge",
+              ".tvc-countdown",
+              ".tvc-bottom-controls",
+              ".tvc-skip-actions",
+              ".tvc-playback-actions",
+              "[class*='tvc-']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchill-city",
+      "matches": [
+        "*://motchill.city/*",
+        "*://*.motchill.city/*"
+      ],
+      "title": "MotChill (motchill.city)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchill-city-css-rmp",
+          "type": "css-hide",
+          "title": "Ẩn player QC floating RMP",
+          "description": "body > .rmp-container fixed z-max (Skip ad / CLOSE). Cloak hosts → global-pop-cdn.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".rmp-container",
+              ".rmp-ad-container",
+              ".rmp-ad-vast-video-player",
+              "[class*='rmp-ad']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rophim",
+      "matches": ["*://rophim.net/*", "*://*.rophim.net/*"],
+      "title": "RoPhim (rophim.net)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "rophim-css-adserver",
+          "type": "css-hide",
+          "title": "Ẩn Revive adserver / catfish / sponsor tiles",
+          "description": "Ẩn .adserver, catfish, sspp, row-topic ads, slide có banner Revive. Network Revive/cloudfront/vic88 → global.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".adserver",
+              ".row-topic-ad",
+              ".row-topic.adserver",
+              ".sspp-area",
+              ".catfish-bottom",
+              ".banner-bottom-double",
+              ".slider-heading-ad-compact",
+              ".swiper-slide:has(.adserver)",
+              ".swiper-slide:has(a[href*='rophim9.vip'])",
+              ".swiper-slide:has(a[href*='vic88.chat'])",
+              "a[href*='rophim9.vip']",
+              "a[href*='vic88.chat']",
+              "img[src*='rophim9.vip']",
+              "img[src*='d351izjhjvccs2.cloudfront.net']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rophim10",
+      "matches": ["*://rophim10.asia/*", "*://*.rophim10.asia/*"],
+      "title": "RoPhim (rophim10.asia)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "rophim10-network-revive-sub",
+          "type": "network",
+          "title": "Chặn Revive subdomain first-party",
+          "description": "q3ei4f.rophim10.asia (c-asyncjs/c-lg/c-cl). Path c-*.php cũng trong global-pop-cdn.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://q3ei4f.rophim10.asia/*",
+              "*://*.rophim10.asia/c-asyncjs.php*",
+              "*://*.rophim10.asia/c-lg.php*",
+              "*://*.rophim10.asia/c-cl.php*"
+            ]
+          }
+        },
+        {
+          "id": "rophim10-css-adserver",
+          "type": "css-hide",
+          "title": "Ẩn Revive adserver / catfish / sponsor tiles",
+          "description": "Twin rophim.net — cùng .adserver UI. Lander vic88/may88 → global.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".adserver",
+              ".row-topic-ad",
+              ".row-topic.adserver",
+              ".sspp-area",
+              ".catfish-bottom",
+              ".banner-bottom-double",
+              ".slider-heading-ad-compact",
+              ".swiper-slide:has(.adserver)",
+              ".swiper-slide:has(a[href*='vic88.chat'])",
+              ".swiper-slide:has(a[href*='c-cl.php'])",
+              "a[href*='vic88.chat']",
+              "a[href*='c-cl.php']",
+              "img[src*='c-lg.php']",
+              "img[src*='d351izjhjvccs2.cloudfront.net']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motphimz",
+      "matches": [
+        "*://motphimz.to/*",
+        "*://*.motphimz.to/*",
+        "*://motphimz.id/*",
+        "*://*.motphimz.id/*"
+      ],
+      "title": "MotPhim (motphimz.to / .id)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motphimz-css-banners",
+          "type": "css-hide",
+          "title": "Ẩn ads-banner / top-fish / cat-fish / popup",
+          "description": "Next CatfishAd: #top-fish, #cat-fish, #top-banner, .popup-ads-banner, .ads-banner. Self-host xx8/ad88 + landers → global.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".ads-banner",
+              "#top-fish",
+              "#cat-fish",
+              "#top-banner",
+              "#body-banner",
+              ".popup-ads-banner",
+              "img[src*='adcenter.cx']",
+              "img[src*='xx8.webp']",
+              "img[src*='xx8-popup']",
+              "img[alt*='popup banner']",
+              "img[alt*='XX8 popup']",
+              "img[src*='ad88.webp']",
+              "img[alt*='banner']",
+              "img[alt*='Banner']",
+              "img[alt*='XX8']",
+              "img[alt*='AD88']",
+              "a[href*='6789x.site']",
+              "a[href*='th3plus.pages.dev']",
+              "a[href*='bit.ly']",
+              "a[href*='adqc.net']",
+              "a[href*='gem88.ws']",
+              "button.no-ads-under",
+              "a.no-ads-under"
+            ],
+            "css": ".popup-ads-banner,.popup-ads-banner *{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;max-height:0!important;overflow:hidden!important}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motphimg",
+      "matches": ["*://motphimg.im/*", "*://*.motphimg.im/*"],
+      "title": "MotPhim (motphimg.im)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motphimg-network-ip-lander",
+          "type": "network",
+          "title": "Chặn lander IP vip",
+          "description": "154.82.109.166 casino lander (GitHub ads → global).",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://154.82.109.166/*"
+            ]
+          }
+        },
+        {
+          "id": "motphimg-css-mcads",
+          "type": "css-hide",
+          "title": "Ẩn mc-topfish / mcads / popup",
+          "description": "Slot #mc-topfish, .mcads-two, #mcads-catfish, #mcads-popup-overlay. Ảnh GitHub motphimh → global.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#mc-topfish",
+              ".mc-topfish-second",
+              ".topfish-close",
+              ".mcads-two",
+              ".mcads-top",
+              "#mcads-top-extra",
+              "#mcads-catfish",
+              "#mcads-popup-overlay",
+              ".mcads-popup-box",
+              ".mcads-popup-link",
+              ".mcads-popup-image",
+              ".mcads-popup-open",
+              "img[src*='giaitritonghop1711-collab']",
+              "img[src*='motphimh']",
+              "a[href*='6789x.site']",
+              "a[href*='bit.ly']",
+              "a[href*='manbet.net']",
+              "a[href*='chinhhang.club']",
+              "a[href*='154.82.109.166']"
+            ]
+          }
+        },
+        {
+          "id": "motphimg-dom-popup",
+          "type": "dom-remove",
+          "title": "Gỡ popup overlay mcads",
+          "description": "Remove #mcads-popup-overlay khỏi DOM.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": ["#mcads-popup-overlay", ".mcads-popup-box"],
+            "observe": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "motphimss",
+      "matches": ["*://motphimss.com/*", "*://*.motphimss.com/*"],
+      "title": "MotPhim (motphimss.com)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motphimss-network-plugins",
+          "type": "network",
+          "title": "Chặn ads-manager + popup-protect (host)",
+          "description": "Host-scoped backup; global cũng block path plugin + uplcm/hai8g.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motphimss.com/wp-content/plugins/ads-manager/*",
+              "*://motphimss.com/wp-content/plugins/popup-protect/*",
+              "*://*.motphimss.com/wp-content/plugins/ads-manager/*",
+              "*://*.motphimss.com/wp-content/plugins/popup-protect/*"
+            ]
+          }
+        },
+        {
+          "id": "motphimss-aam-data",
+          "type": "scriptlet",
+          "title": "Tắt aam_ads_data nếu bật inventory",
+          "description": "Plugin ads-manager có load; hiện aam trống — scriptlet sẵn khi họ đổ banner.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": ["aam_ads_data", "emptyArr"]
+          }
+        },
+        {
+          "id": "motphimss-popupunder",
+          "type": "scriptlet",
+          "title": "Chặn window.open QC (popup-protect)",
+          "description": "plpData → uplcm/hai8g khi click; noop open + global block lander/plugin.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": ["open", "noopFunc"]
+          }
+        },
+        {
+          "id": "motphimss-css-aam",
+          "type": "css-hide",
+          "title": "Ẩn khung AAM / popup nếu inject",
+          "description": "Backup cosmetic khi ads-manager tạo DOM.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".container-aam",
+              ".aam-banner-wrapper",
+              ".aam-banner",
+              ".cat-footer-wrapper",
+              ".cat-header-wrapper",
+              "#popup-overlay",
+              ".popup-overlay",
+              ".ad-popup"
+            ]
+          }
+        },
+        {
+          "id": "motphimss-dom-popup",
+          "type": "dom-remove",
+          "title": "Gỡ popup overlay",
+          "description": "Remove #popup-overlay nếu xuất hiện.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": ["#popup-overlay", ".popup-overlay", ".ad-popup"],
+            "observe": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "rophimz",
+      "matches": ["*://rophimz.to/*", "*://*.rophimz.to/*"],
+      "title": "RoPhim (rophimz.to)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "rophimz-network-banners",
+          "type": "network",
+          "title": "Chặn ảnh QC self-host",
+          "description": "xx8/hi88/qq88/vsbet/ad88.webp trên rophimz. Lander th3plus/6789x/linkroyal → global-casino-landers.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://rophimz.to/xx8.webp",
+              "*://rophimz.to/hi88top.webp",
+              "*://rophimz.to/hi88bot.webp",
+              "*://rophimz.to/hi88cat.webp",
+              "*://rophimz.to/qq88.webp",
+              "*://rophimz.to/vsbet.webp",
+              "*://rophimz.to/ad88.webp",
+              "*://*.rophimz.to/xx8.webp",
+              "*://*.rophimz.to/hi88top.webp",
+              "*://*.rophimz.to/hi88bot.webp",
+              "*://*.rophimz.to/hi88cat.webp",
+              "*://*.rophimz.to/qq88.webp",
+              "*://*.rophimz.to/vsbet.webp",
+              "*://*.rophimz.to/ad88.webp"
+            ]
+          }
+        },
+        {
+          "id": "rophimz-css-banners",
+          "type": "css-hide",
+          "title": "Ẩn catfish / banner top-bottom + nút Hide ads",
+          "description": "Ẩn .sspp-area catfish, ảnh casino self-host, anchor lander, nút floating anti-adblock.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".sspp-area",
+              ".sspp-area.is-catfish",
+              ".top-middle-banner-offset",
+              ".top-middle-banner-pad",
+              "img[src*='xx8.webp']",
+              "img[src*='hi88top.webp']",
+              "img[src*='hi88bot.webp']",
+              "img[src*='hi88cat.webp']",
+              "img[src*='qq88.webp']",
+              "img[src*='vsbet.webp']",
+              "img[src*='ad88.webp']",
+              "img[alt*='top banner']",
+              "img[alt*='catfish banner']",
+              "img[alt*='home bottom static']",
+              "a[href*='th3plus.pages.dev']",
+              "a[href*='6789x.site']",
+              "a[href*='shortlink.linkroyal.workers.dev']",
+              "button.no-ads-under"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motphimchilll-buzz",
+      "matches": [
+        "*://motphimchilll.buzz/*",
+        "*://*.motphimchilll.buzz/*"
+      ],
+      "title": "MotPhimChill (motphimchilll.buzz)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motphimchilll-buzz-network-hideads",
+          "type": "network",
+          "title": "Chặn hideads1.js (popunder sun.win)",
+          "description": "Fake hide_catfish → window.open lp.sun.win. Cloaked driver/waust/immoved → global-pop-cdn.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motphimchilll.buzz/js/hideads1.js",
+              "*://*.motphimchilll.buzz/js/hideads1.js"
+            ]
+          }
+        },
+        {
+          "id": "motphimchilll-buzz-scriptlet-open",
+          "type": "scriptlet",
+          "title": "Tắt window.open lander",
+          "description": "Backup nếu hideads lọt — open→noop.",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": ["open", "noopFunc"]
+          }
+        },
+        {
+          "id": "motphimchilll-buzz-css-slots",
+          "type": "css-hide",
+          "title": "Ẩn mp-adz / watch-banner / catfish_ad",
+          "description": "Slot MotChill theme: .mp-adz, .ad-container.watch-banner-2, #catfish_ad*. Cloaked inject → global.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".mp-adz",
+              ".mp-adb",
+              "#mp-adx-wc",
+              ".ad-container",
+              ".ad-container.watch-banner-2",
+              ".watch-banner-2",
+              "#catfish_ad",
+              "#catfish_ad_top",
+              "a[href*='lp.sun.win']",
+              "a[href*='sun.win']"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phimmoic-cc",
+      "matches": [
+        "*://phimmoic.cc/*",
+        "*://*.phimmoic.cc/*",
+        "*://phimmoic.vc/*",
+        "*://*.phimmoic.vc/*"
+      ],
+      "title": "PhimMoi (phimmoic.cc)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "phimmoic-cc-network-revive",
+          "type": "network",
+          "title": "Chặn Revive rail (q7suat)",
+          "description": "q7suat.phimmoic.cc c-asyncjs/c-lg/c-cl. Path c-*.php + cloudfront + landers → global.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://q7suat.phimmoic.cc/*",
+              "*://q7suat.phimmoic.vc/*"
+            ]
+          }
+        },
+        {
+          "id": "phimmoic-cc-css-rail",
+          "type": "css-hide",
+          "title": "Ẩn rail / catfish / slot Revive",
+          "description": "Stack D twin motchillwe: .site-rail-ad + [data-placement] + catfish. Layout flex (không xl:grid).",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".site-rail-ad",
+              ".site-rail-promo",
+              ".catfish-banner",
+              ".inline-ad-pair",
+              ".site-header-promo",
+              "[data-placement]",
+              ".revive-frame",
+              ".movie-card-may-logo",
+              ".game-logo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "phimmoiz-beer",
+      "matches": [
+        "*://phimmoiz.beer/*",
+        "*://*.phimmoiz.beer/*"
+      ],
+      "title": "PhimMoi (phimmoiz.beer)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "phimmoiz-beer-network-r2",
+          "type": "network",
+          "title": "Chặn CDN banner R2 (F168/F8bet)",
+          "description": "pub-…r2.dev GIF casino. Lander 6789x → global-casino-landers; R2 cũng trong global-pop-cdn.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://pub-5fed774e465e4b98976b32ac90065247.r2.dev/*"
+            ]
+          }
+        },
+        {
+          "id": "phimmoiz-beer-css-slots",
+          "type": "css-hide",
+          "title": "Ẩn mọi slot aria Quảng cáo + popup-banner",
+          "description": "Gồm section nổi bật, DIV dưới player, aside catfish, .popup-banner, img alt Quảng cáo.",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "[aria-label*='Quảng cáo']",
+              ".popup-banner",
+              "img[alt='Quảng cáo']",
+              "img[src*='pub-5fed774e465e4b98976b32ac90065247.r2.dev']",
+              "a[href*='6789x.site']",
+              "a[href*='bit.ly/'][rel*='nofollow']"
+            ]
+          }
+        },
+        {
+          "id": "phimmoiz-beer-open-noop",
+          "type": "scriptlet",
+          "title": "Chặn window.open lander",
+          "description": "Backup nếu click player/banner cố mở tab casino (bit.ly / 6789x).",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": ["open", "noopFunc"]
+          }
+        }
+      ]
+    }
+  ]
+}
