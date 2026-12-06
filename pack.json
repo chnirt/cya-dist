@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "2026.3.5.59",
-  "updatedAt": "2026-12-06T06:20:00.000Z",
+  "packVersion": "2026.3.5.60",
+  "updatedAt": "2026-12-06T07:00:00.000Z",
   "global": {
     "id": "global-baseline",
     "title": "Global shared baseline",
@@ -738,6 +738,11 @@
       ],
       "title": "PhimMotChill (phimmotchills.sbs)",
       "enabledByDefault": true,
+      "warning": {
+        "level": "critical",
+        "title": "Thu thập ngầm",
+        "body": "Trang này gửi fingerprint (WebGL/GPU) và cookie-sync ID sang sàn QC — không phải banner. Bật chặn để cắt idgraph; phim vẫn chạy."
+      },
       "techniques": [
         {
           "id": "phimmotchills-sbs-network",
