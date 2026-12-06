@@ -6,7 +6,7 @@ Chặn quảng cáo trên site phim đã cấu hình. **Cài một lần** — r
 
 ## Cài nhanh
 
-1. [**Tải clean-your-ads.zip**](https://github.com/chnirt/cya-dist/releases/latest/download/clean-your-ads.zip)
+1. [**Tải clean-your-ads.zip**](https://github.com/chnirt/cya-dist/releases/download/v0.2.47/clean-your-ads.zip) (hoặc [latest](https://github.com/chnirt/cya-dist/releases/latest/download/clean-your-ads.zip))
 2. Giải nén ra folder cố định (vd. `~/Applications/clean-your-ads`)
 3. `chrome://extensions` → bật **Developer mode** → **Load unpacked** → chọn folder đó
 4. Xong — **không** Remove/Load lại mỗi ngày
