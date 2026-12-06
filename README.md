@@ -6,7 +6,7 @@ Chặn quảng cáo trên site phim đã cấu hình. **Cài một lần** — r
 
 ## Cài nhanh
 
-1. [**Tải clean-your-ads.zip**](https://github.com/chnirt/cya-dist/releases/download/v0.2.48/clean-your-ads.zip) (hoặc [latest](https://github.com/chnirt/cya-dist/releases/latest/download/clean-your-ads.zip))
+1. [**Tải clean-your-ads.zip**](https://github.com/chnirt/cya-dist/releases/download/v0.2.49/clean-your-ads.zip) (hoặc [latest](https://github.com/chnirt/cya-dist/releases/latest/download/clean-your-ads.zip))
 2. Giải nén ra folder cố định (vd. `~/Applications/clean-your-ads`)
 3. `chrome://extensions` → bật **Developer mode** → **Load unpacked** → chọn folder đó
 4. Xong — **không** Remove/Load lại mỗi ngày
@@ -25,4 +25,4 @@ Kéo `clean-your-ads.crx` vào `chrome://extensions` (Developer mode). Chrome h�
 - Latest code: tag `v*` — `clean-your-ads.zip`, `clean-your-ads.crx`, `pack.json`
 - Latest rules: [`pack.json` on `main`](https://raw.githubusercontent.com/chnirt/cya-dist/main/pack.json) (extension tự kéo)
 
-Hiện tại: extension **0.2.48** · pack **2026.3.5.60**
+Hiện tại: extension **0.2.49** · pack **2026.3.5.60**
