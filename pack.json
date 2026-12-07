@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "2026.3.5.61",
-  "updatedAt": "2026-12-06T07:00:00.000Z",
+  "packVersion": "2026.3.5.72",
+  "updatedAt": "2026-12-07T10:00:00.000Z",
   "global": {
     "id": "global-baseline",
     "title": "Global shared baseline",
@@ -76,7 +76,11 @@
             "*://zo88chinhhang.club/*",
             "*://lp.sun.win/*",
             "*://*.sun.win/*",
-            "*://sun.win/*"
+            "*://sun.win/*",
+            "*://fly88a1.site/*",
+            "*://*.fly88a1.site/*",
+            "*://ok999.me/*",
+            "*://*.ok999.me/*"
           ]
         }
       },
@@ -1357,6 +1361,96 @@
           "type": "scriptlet",
           "title": "Chặn window.open lander",
           "description": "Backup nếu click player/banner cố mở tab casino (bit.ly / 6789x).",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": [
+              "open",
+              "noopFunc"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motchilldo-net",
+      "matches": [
+        "*://motchilldo.net/*",
+        "*://*.motchilldo.net/*"
+      ],
+      "title": "MotChill (motchilldo.net)",
+      "enabledByDefault": true,
+      "techniques": [
+        {
+          "id": "motchilldo-aam-data",
+          "type": "scriptlet",
+          "title": "Tắt nguồn chung aam_ads_data",
+          "description": "Làm rỗng aam_ads_data → adsmanager không tạo banner/player ads/popup (tránh QC chồng audio phim).",
+          "enabledByDefault": true,
+          "config": {
+            "scriptlet": "set-constant",
+            "args": [
+              "aam_ads_data",
+              "emptyArr"
+            ]
+          }
+        },
+        {
+          "id": "motchilldo-network",
+          "type": "network",
+          "title": "Chặn ads-manager + /ads/*",
+          "description": "Backup: không tải adsmanager/popup + path /ads/* first-party.",
+          "enabledByDefault": true,
+          "config": {
+            "block": [
+              "*://motchilldo.net/wp-content/plugins/ads-manager/*",
+              "*://*.motchilldo.net/wp-content/plugins/ads-manager/*",
+              "*://motchilldo.net/wp-content/plugins/popup-protect/*",
+              "*://*.motchilldo.net/wp-content/plugins/popup-protect/*",
+              "*://motchilldo.net/ads/*",
+              "*://*.motchilldo.net/ads/*"
+            ]
+          }
+        },
+        {
+          "id": "motchilldo-css-aam",
+          "type": "css-hide",
+          "title": "Ẩn khung AAM / catfish (backup)",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              ".container-aam",
+              ".aam-banner-wrapper",
+              ".aam-banner",
+              ".aam-player-banner",
+              ".container-aam-player",
+              ".cat-footer-wrapper",
+              ".cat-header-wrapper",
+              ".cat-header",
+              ".cat-a",
+              ".cat-close-btn"
+            ]
+          }
+        },
+        {
+          "id": "motchilldo-dom-popup",
+          "type": "dom-remove",
+          "title": "Xóa popup phủ màn",
+          "enabledByDefault": true,
+          "config": {
+            "selectors": [
+              "#popup-overlay",
+              ".popup-overlay",
+              ".ad-popup",
+              "#close-ad-btn"
+            ],
+            "observe": true
+          }
+        },
+        {
+          "id": "motchilldo-popupunder",
+          "type": "scriptlet",
+          "title": "Chặn mở tab QC (popupunder)",
           "enabledByDefault": true,
           "config": {
             "scriptlet": "set-constant",
