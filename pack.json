@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "2026.3.5.60",
+  "packVersion": "2026.3.5.61",
   "updatedAt": "2026-12-06T07:00:00.000Z",
   "global": {
     "id": "global-baseline",
@@ -11,7 +11,7 @@
       {
         "id": "global-easy-ads",
         "type": "network",
-        "title": "Chặn domain ads phổ biến (toàn cục)",
+        "title": "Chặn domain ads phổ biến",
         "description": "Chặn doubleclick, googlesyndication, taboola…",
         "enabledByDefault": true,
         "config": {
@@ -34,7 +34,7 @@
       {
         "id": "global-casino-landers",
         "type": "network",
-        "title": "Chặn lander casino / shortlink (toàn cục)",
+        "title": "Chặn lander casino / shortlink",
         "description": "th3plus, 6789x, MAY88/FO88/Zowin/VIC88, linkroyal + bitly VN — dùng chung nhiều mirror.",
         "enabledByDefault": true,
         "config": {
@@ -83,7 +83,7 @@
       {
         "id": "global-casino-assets",
         "type": "network",
-        "title": "Chặn ảnh casino self-host theo tên file (toàn cục)",
+        "title": "Chặn ảnh casino self-host theo tên file",
         "description": "xx8/ad88/vsbet/u888/hi88/qq88.webp (+ xx8-popup) — tên file QC cố định trên nhiều mirror; không chặn mọi .webp.",
         "enabledByDefault": true,
         "config": {
@@ -105,7 +105,7 @@
       {
         "id": "global-pop-cdn",
         "type": "network",
-        "title": "Chặn pop / inject CDN (toàn cục)",
+        "title": "Chặn pop / inject CDN",
         "description": "WP ads-manager/popup-protect, adcenter.cx, GitHub ads repos (giaitritonghop…), khustile, AdCash, Revive, cloudfront ads CDN.",
         "enabledByDefault": true,
         "config": {
@@ -161,7 +161,7 @@
       {
         "id": "global-player-ad-cdn",
         "type": "network",
-        "title": "Chặn CDN video QC trong player (toàn cục)",
+        "title": "Chặn CDN video QC trong player",
         "description": "streamxx normal-ads + video.subflix.co TVC. Không chặn streamc / stream-hls.subflix (phim).",
         "enabledByDefault": true,
         "config": {
@@ -176,7 +176,7 @@
       {
         "id": "global-idgraph",
         "type": "network",
-        "title": "Chặn fingerprint + cookie-sync ngầm (toàn cục)",
+        "title": "Chặn fingerprint + cookie-sync ngầm",
         "description": "Connatix identity / Lotame crwdcntrl / dtscout / ingage — không phải banner.",
         "enabledByDefault": true,
         "config": {
@@ -199,18 +199,21 @@
       {
         "id": "global-aam-empty",
         "type": "scriptlet",
-        "title": "Tắt aam_ads_data (toàn cục)",
+        "title": "Tắt aam_ads_data",
         "description": "WP ads-manager: empty aam_ads_data trên mọi trang — mirror AAM mới hưởng ngay.",
         "enabledByDefault": true,
         "config": {
           "scriptlet": "set-constant",
-          "args": ["aam_ads_data", "emptyArr"]
+          "args": [
+            "aam_ads_data",
+            "emptyArr"
+          ]
         }
       },
       {
         "id": "global-cosmetic-slots",
         "type": "css-hide",
-        "title": "Ẩn khung QC đã biết (toàn cục)",
+        "title": "Ẩn khung QC đã biết",
         "description": "Slot chứng minh qua nhiều mirror — kế thừa không cần site profile. Selector cụ thể, không [class*=ad].",
         "enabledByDefault": true,
         "config": {
@@ -297,7 +300,7 @@
       {
         "id": "global-dom-overlays",
         "type": "dom-remove",
-        "title": "Gỡ overlay QC đã biết (toàn cục)",
+        "title": "Gỡ overlay QC đã biết",
         "description": "Remove overlay bắt click / popup đã thấy trên nhiều site.",
         "enabledByDefault": true,
         "config": {
@@ -596,7 +599,10 @@
     },
     {
       "id": "motchilln-bz",
-      "matches": ["*://motchilln.bz/*", "*://*.motchilln.bz/*"],
+      "matches": [
+        "*://motchilln.bz/*",
+        "*://*.motchilln.bz/*"
+      ],
       "title": "MotChill (motchilln.bz)",
       "enabledByDefault": true,
       "techniques": [
@@ -642,7 +648,10 @@
     },
     {
       "id": "phimchillp-im",
-      "matches": ["*://phimchillp.im/*", "*://*.phimchillp.im/*"],
+      "matches": [
+        "*://phimchillp.im/*",
+        "*://*.phimchillp.im/*"
+      ],
       "title": "PhimChill (phimchillp.im)",
       "enabledByDefault": true,
       "techniques": [
@@ -716,14 +725,22 @@
           "description": "#isframe-click-overlay (player iframe) + #dontfoid (AdCash) — remove khỏi DOM, không chỉ ẩn CSS.",
           "enabledByDefault": true,
           "config": {
-            "selectors": ["#isframe-click-overlay", "#dontfoid", "div[znid]", "#aclib"]
+            "selectors": [
+              "#isframe-click-overlay",
+              "#dontfoid",
+              "div[znid]",
+              "#aclib"
+            ]
           }
         }
       ]
     },
     {
       "id": "motchillea-mom",
-      "matches": ["*://motchillea.mom/*", "*://*.motchillea.mom/*"],
+      "matches": [
+        "*://motchillea.mom/*",
+        "*://*.motchillea.mom/*"
+      ],
       "title": "MotChill (motchillea.mom)",
       "enabledByDefault": true,
       "techniques": []
@@ -763,7 +780,9 @@
           "description": "Remove #tvc-ad-overlay khỏi DOM (css-hide vẫn giữ).",
           "enabledByDefault": true,
           "config": {
-            "selectors": ["#tvc-ad-overlay"]
+            "selectors": [
+              "#tvc-ad-overlay"
+            ]
           }
         },
         {
@@ -837,7 +856,10 @@
     },
     {
       "id": "rophim",
-      "matches": ["*://rophim.net/*", "*://*.rophim.net/*"],
+      "matches": [
+        "*://rophim.net/*",
+        "*://*.rophim.net/*"
+      ],
       "title": "RoPhim (rophim.net)",
       "enabledByDefault": true,
       "techniques": [
@@ -870,7 +892,10 @@
     },
     {
       "id": "rophim10",
-      "matches": ["*://rophim10.asia/*", "*://*.rophim10.asia/*"],
+      "matches": [
+        "*://rophim10.asia/*",
+        "*://*.rophim10.asia/*"
+      ],
       "title": "RoPhim (rophim10.asia)",
       "enabledByDefault": true,
       "techniques": [
@@ -966,7 +991,10 @@
     },
     {
       "id": "motphimg",
-      "matches": ["*://motphimg.im/*", "*://*.motphimg.im/*"],
+      "matches": [
+        "*://motphimg.im/*",
+        "*://*.motphimg.im/*"
+      ],
       "title": "MotPhim (motphimg.im)",
       "enabledByDefault": true,
       "techniques": [
@@ -1019,7 +1047,10 @@
           "description": "Remove #mcads-popup-overlay khỏi DOM.",
           "enabledByDefault": true,
           "config": {
-            "selectors": ["#mcads-popup-overlay", ".mcads-popup-box"],
+            "selectors": [
+              "#mcads-popup-overlay",
+              ".mcads-popup-box"
+            ],
             "observe": true
           }
         }
@@ -1027,7 +1058,10 @@
     },
     {
       "id": "motphimss",
-      "matches": ["*://motphimss.com/*", "*://*.motphimss.com/*"],
+      "matches": [
+        "*://motphimss.com/*",
+        "*://*.motphimss.com/*"
+      ],
       "title": "MotPhim (motphimss.com)",
       "enabledByDefault": true,
       "techniques": [
@@ -1054,7 +1088,10 @@
           "enabledByDefault": true,
           "config": {
             "scriptlet": "set-constant",
-            "args": ["aam_ads_data", "emptyArr"]
+            "args": [
+              "aam_ads_data",
+              "emptyArr"
+            ]
           }
         },
         {
@@ -1065,7 +1102,10 @@
           "enabledByDefault": true,
           "config": {
             "scriptlet": "set-constant",
-            "args": ["open", "noopFunc"]
+            "args": [
+              "open",
+              "noopFunc"
+            ]
           }
         },
         {
@@ -1094,7 +1134,11 @@
           "description": "Remove #popup-overlay nếu xuất hiện.",
           "enabledByDefault": true,
           "config": {
-            "selectors": ["#popup-overlay", ".popup-overlay", ".ad-popup"],
+            "selectors": [
+              "#popup-overlay",
+              ".popup-overlay",
+              ".ad-popup"
+            ],
             "observe": true
           }
         }
@@ -1102,7 +1146,10 @@
     },
     {
       "id": "rophimz",
-      "matches": ["*://rophimz.to/*", "*://*.rophimz.to/*"],
+      "matches": [
+        "*://rophimz.to/*",
+        "*://*.rophimz.to/*"
+      ],
       "title": "RoPhim (rophimz.to)",
       "enabledByDefault": true,
       "techniques": [
@@ -1192,7 +1239,10 @@
           "enabledByDefault": true,
           "config": {
             "scriptlet": "set-constant",
-            "args": ["open", "noopFunc"]
+            "args": [
+              "open",
+              "noopFunc"
+            ]
           }
         },
         {
@@ -1310,7 +1360,10 @@
           "enabledByDefault": true,
           "config": {
             "scriptlet": "set-constant",
-            "args": ["open", "noopFunc"]
+            "args": [
+              "open",
+              "noopFunc"
+            ]
           }
         }
       ]

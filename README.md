@@ -47,4 +47,4 @@ Kéo `clean-your-ads.crx` vào Extensions (Developer mode). Chrome hỏi [`updat
 - Code: tag `v*` — zip / crx / pack  
 - Rules mới nhất: [`pack.json` on main](https://raw.githubusercontent.com/chnirt/cya-dist/main/pack.json)
 
-**Hiện tại:** extension **0.2.57** · pack **2026.3.5.60**
+**Hiện tại:** extension **0.2.59** · pack **2026.3.5.61**
